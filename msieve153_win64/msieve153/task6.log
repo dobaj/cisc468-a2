@@ -1,0 +1,23 @@
+Tue Feb 10 15:59:41 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -g 0 -v -np
+Tue Feb 10 16:02:51 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -g 0 -v -np
+Tue Feb 10 16:12:15 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -v -np
+Tue Feb 10 16:13:22 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -v -np
+Tue Feb 10 16:19:02 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -v -np
+Tue Feb 10 16:19:46 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -v -np
+Tue Feb 10 16:20:25 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -v -np
+Tue Feb 10 16:20:47 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -v -np
+Tue Feb 10 16:22:00 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -v -np
+Tue Feb 10 16:22:31 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -v -np
+Tue Feb 10 16:23:23 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -v -np
+Tue Feb 10 17:10:24 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -t 4 -nc1
+Tue Feb 10 17:11:52 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -t 4 -nc2
+Tue Feb 10 17:12:47 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -t 4 -nc3
+Tue Feb 10 17:13:16 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -t 4 -nc3
+Tue Feb 10 17:13:44 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -t 4 -nc3
+Tue Feb 10 17:16:36 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -g 1 -v -np
+Tue Feb 10 17:16:54 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -v -np
+Tue Feb 10 17:46:22 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -t 4 -nc1
+Tue Feb 10 17:47:16 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -t 4 -nc2
+Tue Feb 10 17:47:59 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -t 4 -nc3
+Fri Feb 13 19:49:59 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -t 4 -nc3
+Fri Feb 13 20:07:51 2026 -> msieve -s ..\..\task6.dat -l ..\..\task6.log -i ..\..\task6.ini -nf ..\..\task6.fb -t 4 -nc3

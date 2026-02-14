@@ -1,0 +1,362 @@
+Tue Feb 10 17:16:54 2026 -> factmsieve.py (v0.76)
+Tue Feb 10 17:16:54 2026 -> This is client 1 of 1
+Tue Feb 10 17:16:54 2026 -> Running on 4 Cores with 1 hyper-thread per Core
+Tue Feb 10 17:16:54 2026 -> Working with NAME = task6
+Tue Feb 10 17:16:54 2026 -> Running polynomial selection ...
+Tue Feb 10 17:16:54 2026  
+Tue Feb 10 17:16:54 2026  
+Tue Feb 10 17:16:54 2026  Msieve v. 1.53 (SVN 1005)
+Tue Feb 10 17:16:54 2026  random seeds: d63473ac d76e72b0
+Tue Feb 10 17:16:54 2026  factoring 21565376795800530644778231222493061486717797418998383471131189682516193666415838029014125893 (92 digits)
+Tue Feb 10 17:16:55 2026  searching for 15-digit factors
+Tue Feb 10 17:16:55 2026  commencing number field sieve (92-digit input)
+Tue Feb 10 17:16:55 2026  commencing number field sieve polynomial selection
+Tue Feb 10 17:16:55 2026  polynomial degree: 4
+Tue Feb 10 17:16:55 2026  max stage 1 norm: 4.03e+015
+Tue Feb 10 17:16:55 2026  max stage 2 norm: 6.02e+014
+Tue Feb 10 17:16:55 2026  min E-value: 2.97e-008
+Tue Feb 10 17:16:55 2026  poly select deadline: 764
+Tue Feb 10 17:16:55 2026  time limit set to 0.21 CPU-hours
+Tue Feb 10 17:16:55 2026  expecting poly E from 4.00e-008 to > 4.60e-008
+Tue Feb 10 17:16:55 2026  searching leading coefficients from 1 to 13615235
+Tue Feb 10 17:31:18 2026  polynomial selection complete
+Tue Feb 10 17:31:18 2026  R0: -12094120727604067025271
+Tue Feb 10 17:31:18 2026  R1: 53247074255
+Tue Feb 10 17:31:18 2026  A0: 21450606238005323049201518
+Tue Feb 10 17:31:18 2026  A1: 119904348999301866469
+Tue Feb 10 17:31:18 2026  A2: -340629552066634
+Tue Feb 10 17:31:18 2026  A3: -358329836
+Tue Feb 10 17:31:18 2026  A4: 1008
+Tue Feb 10 17:31:18 2026  skew 527927.17, size 1.510e-012, alpha -4.864, combined = 4.049e-008 rroots = 2
+Tue Feb 10 17:31:18 2026  elapsed time 00:14:24
+Tue Feb 10 17:31:18 2026 -> Selected lattice siever: gnfs-lasieve4I11e
+Tue Feb 10 17:31:18 2026 -> Creating param file to detect parameter changes...
+Tue Feb 10 17:31:18 2026 -> Running setup ...
+Tue Feb 10 17:31:18 2026 -> Estimated minimum relations needed: 1.71e+06
+Tue Feb 10 17:31:18 2026 -> cleaning up before a restart
+Tue Feb 10 17:31:18 2026 -> Running lattice siever ...
+Tue Feb 10 17:31:18 2026 -> entering sieving loop
+Tue Feb 10 17:31:18 2026 -> making sieve job for q = 350000 in 350000 .. 360000 as file task6.job.T0
+Tue Feb 10 17:31:18 2026 -> making sieve job for q = 360000 in 360000 .. 370000 as file task6.job.T1
+Tue Feb 10 17:31:18 2026 -> making sieve job for q = 370000 in 370000 .. 380000 as file task6.job.T2
+Tue Feb 10 17:31:18 2026 -> making sieve job for q = 380000 in 380000 .. 390000 as file task6.job.T3
+Tue Feb 10 17:31:18 2026 -> Lattice sieving algebraic q from 350000 to 390000.
+Tue Feb 10 17:31:18 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T0 -v -n0 -a task6.job.T0
+Tue Feb 10 17:31:18 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T1 -v -n1 -a task6.job.T1
+Tue Feb 10 17:31:18 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T2 -v -n2 -a task6.job.T2
+Tue Feb 10 17:31:18 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T3 -v -n3 -a task6.job.T3
+Tue Feb 10 17:33:55 2026 Found 227002 relations, 13.3% of the estimated minimum (1710000).
+Tue Feb 10 17:33:55 2026 LatSieveTime: 157.344
+Tue Feb 10 17:33:55 2026 -> making sieve job for q = 390000 in 390000 .. 400000 as file task6.job.T0
+Tue Feb 10 17:33:55 2026 -> making sieve job for q = 400000 in 400000 .. 410000 as file task6.job.T1
+Tue Feb 10 17:33:55 2026 -> making sieve job for q = 410000 in 410000 .. 420000 as file task6.job.T2
+Tue Feb 10 17:33:55 2026 -> making sieve job for q = 420000 in 420000 .. 430000 as file task6.job.T3
+Tue Feb 10 17:33:55 2026 -> Lattice sieving algebraic q from 390000 to 430000.
+Tue Feb 10 17:33:55 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T0 -v -n0 -a task6.job.T0
+Tue Feb 10 17:33:56 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T1 -v -n1 -a task6.job.T1
+Tue Feb 10 17:33:56 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T2 -v -n2 -a task6.job.T2
+Tue Feb 10 17:33:56 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T3 -v -n3 -a task6.job.T3
+Tue Feb 10 17:35:56 2026 Found 455405 relations, 26.6% of the estimated minimum (1710000).
+Tue Feb 10 17:35:56 2026 LatSieveTime: 120.932
+Tue Feb 10 17:35:56 2026 -> making sieve job for q = 430000 in 430000 .. 440000 as file task6.job.T0
+Tue Feb 10 17:35:56 2026 -> making sieve job for q = 440000 in 440000 .. 450000 as file task6.job.T1
+Tue Feb 10 17:35:56 2026 -> making sieve job for q = 450000 in 450000 .. 460000 as file task6.job.T2
+Tue Feb 10 17:35:56 2026 -> making sieve job for q = 460000 in 460000 .. 470000 as file task6.job.T3
+Tue Feb 10 17:35:56 2026 -> Lattice sieving algebraic q from 430000 to 470000.
+Tue Feb 10 17:35:56 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T0 -v -n0 -a task6.job.T0
+Tue Feb 10 17:35:56 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T1 -v -n1 -a task6.job.T1
+Tue Feb 10 17:35:56 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T2 -v -n2 -a task6.job.T2
+Tue Feb 10 17:35:56 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T3 -v -n3 -a task6.job.T3
+Tue Feb 10 17:37:35 2026 Found 681415 relations, 39.8% of the estimated minimum (1710000).
+Tue Feb 10 17:37:35 2026 LatSieveTime: 98.7966
+Tue Feb 10 17:37:35 2026 -> making sieve job for q = 470000 in 470000 .. 480000 as file task6.job.T0
+Tue Feb 10 17:37:35 2026 -> making sieve job for q = 480000 in 480000 .. 490000 as file task6.job.T1
+Tue Feb 10 17:37:35 2026 -> making sieve job for q = 490000 in 490000 .. 500000 as file task6.job.T2
+Tue Feb 10 17:37:35 2026 -> making sieve job for q = 500000 in 500000 .. 510000 as file task6.job.T3
+Tue Feb 10 17:37:35 2026 -> Lattice sieving algebraic q from 470000 to 510000.
+Tue Feb 10 17:37:35 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T0 -v -n0 -a task6.job.T0
+Tue Feb 10 17:37:35 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T1 -v -n1 -a task6.job.T1
+Tue Feb 10 17:37:35 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T2 -v -n2 -a task6.job.T2
+Tue Feb 10 17:37:35 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T3 -v -n3 -a task6.job.T3
+Tue Feb 10 17:39:19 2026 Found 905868 relations, 53.0% of the estimated minimum (1710000).
+Tue Feb 10 17:39:19 2026 LatSieveTime: 103.311
+Tue Feb 10 17:39:19 2026 -> making sieve job for q = 510000 in 510000 .. 520000 as file task6.job.T0
+Tue Feb 10 17:39:19 2026 -> making sieve job for q = 520000 in 520000 .. 530000 as file task6.job.T1
+Tue Feb 10 17:39:19 2026 -> making sieve job for q = 530000 in 530000 .. 540000 as file task6.job.T2
+Tue Feb 10 17:39:19 2026 -> making sieve job for q = 540000 in 540000 .. 550000 as file task6.job.T3
+Tue Feb 10 17:39:19 2026 -> Lattice sieving algebraic q from 510000 to 550000.
+Tue Feb 10 17:39:19 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T0 -v -n0 -a task6.job.T0
+Tue Feb 10 17:39:19 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T1 -v -n1 -a task6.job.T1
+Tue Feb 10 17:39:19 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T2 -v -n2 -a task6.job.T2
+Tue Feb 10 17:39:19 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T3 -v -n3 -a task6.job.T3
+Tue Feb 10 17:40:58 2026 Found 1131362 relations, 66.2% of the estimated minimum (1710000).
+Tue Feb 10 17:40:58 2026 LatSieveTime: 99.0676
+Tue Feb 10 17:40:58 2026 -> making sieve job for q = 550000 in 550000 .. 560000 as file task6.job.T0
+Tue Feb 10 17:40:58 2026 -> making sieve job for q = 560000 in 560000 .. 570000 as file task6.job.T1
+Tue Feb 10 17:40:58 2026 -> making sieve job for q = 570000 in 570000 .. 580000 as file task6.job.T2
+Tue Feb 10 17:40:58 2026 -> making sieve job for q = 580000 in 580000 .. 590000 as file task6.job.T3
+Tue Feb 10 17:40:58 2026 -> Lattice sieving algebraic q from 550000 to 590000.
+Tue Feb 10 17:40:58 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T0 -v -n0 -a task6.job.T0
+Tue Feb 10 17:40:58 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T1 -v -n1 -a task6.job.T1
+Tue Feb 10 17:40:58 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T2 -v -n2 -a task6.job.T2
+Tue Feb 10 17:40:58 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T3 -v -n3 -a task6.job.T3
+Tue Feb 10 17:42:42 2026 Found 1355058 relations, 79.2% of the estimated minimum (1710000).
+Tue Feb 10 17:42:42 2026 LatSieveTime: 104.833
+Tue Feb 10 17:42:42 2026 -> making sieve job for q = 590000 in 590000 .. 600000 as file task6.job.T0
+Tue Feb 10 17:42:42 2026 -> making sieve job for q = 600000 in 600000 .. 610000 as file task6.job.T1
+Tue Feb 10 17:42:42 2026 -> making sieve job for q = 610000 in 610000 .. 620000 as file task6.job.T2
+Tue Feb 10 17:42:42 2026 -> making sieve job for q = 620000 in 620000 .. 630000 as file task6.job.T3
+Tue Feb 10 17:42:43 2026 -> Lattice sieving algebraic q from 590000 to 630000.
+Tue Feb 10 17:42:43 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T0 -v -n0 -a task6.job.T0
+Tue Feb 10 17:42:43 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T1 -v -n1 -a task6.job.T1
+Tue Feb 10 17:42:43 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T2 -v -n2 -a task6.job.T2
+Tue Feb 10 17:42:43 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T3 -v -n3 -a task6.job.T3
+Tue Feb 10 17:44:38 2026 Found 1570451 relations, 91.8% of the estimated minimum (1710000).
+Tue Feb 10 17:44:38 2026 LatSieveTime: 115.639
+Tue Feb 10 17:44:38 2026 -> making sieve job for q = 630000 in 630000 .. 640000 as file task6.job.T0
+Tue Feb 10 17:44:38 2026 -> making sieve job for q = 640000 in 640000 .. 650000 as file task6.job.T1
+Tue Feb 10 17:44:38 2026 -> making sieve job for q = 650000 in 650000 .. 660000 as file task6.job.T2
+Tue Feb 10 17:44:38 2026 -> making sieve job for q = 660000 in 660000 .. 670000 as file task6.job.T3
+Tue Feb 10 17:44:38 2026 -> Lattice sieving algebraic q from 630000 to 670000.
+Tue Feb 10 17:44:38 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T0 -v -n0 -a task6.job.T0
+Tue Feb 10 17:44:38 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T1 -v -n1 -a task6.job.T1
+Tue Feb 10 17:44:38 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T2 -v -n2 -a task6.job.T2
+Tue Feb 10 17:44:38 2026 -> gnfs-lasieve4I11e -k -o spairs.out.T3 -v -n3 -a task6.job.T3
+Tue Feb 10 17:46:22 2026 Found 1784807 relations, 104.4% of the estimated minimum (1710000).
+Tue Feb 10 17:46:22 2026  
+Tue Feb 10 17:46:22 2026  
+Tue Feb 10 17:46:22 2026  Msieve v. 1.53 (SVN 1005)
+Tue Feb 10 17:46:22 2026  random seeds: fd312c68 12fe7566
+Tue Feb 10 17:46:22 2026  factoring 21565376795800530644778231222493061486717797418998383471131189682516193666415838029014125893 (92 digits)
+Tue Feb 10 17:46:23 2026  searching for 15-digit factors
+Tue Feb 10 17:46:23 2026  commencing number field sieve (92-digit input)
+Tue Feb 10 17:46:23 2026  R0: -12094120727604067025271
+Tue Feb 10 17:46:23 2026  R1: 53247074255
+Tue Feb 10 17:46:23 2026  A0: 21450606238005323049201518
+Tue Feb 10 17:46:23 2026  A1: 119904348999301866469
+Tue Feb 10 17:46:23 2026  A2: -340629552066634
+Tue Feb 10 17:46:23 2026  A3: -358329836
+Tue Feb 10 17:46:23 2026  A4: 1008
+Tue Feb 10 17:46:23 2026  skew 527927.17, size 1.510e-012, alpha -4.864, combined = 4.049e-008 rroots = 2
+Tue Feb 10 17:46:23 2026  
+Tue Feb 10 17:46:23 2026  commencing relation filtering
+Tue Feb 10 17:46:23 2026  estimated available RAM is 16226.7 MB
+Tue Feb 10 17:46:23 2026  commencing duplicate removal, pass 1
+Tue Feb 10 17:46:47 2026  found 226115 hash collisions in 1784806 relations
+Tue Feb 10 17:46:50 2026  added 64129 free relations
+Tue Feb 10 17:46:50 2026  commencing duplicate removal, pass 2
+Tue Feb 10 17:46:51 2026  found 204999 duplicates and 1643936 unique relations
+Tue Feb 10 17:46:51 2026  memory use: 8.7 MB
+Tue Feb 10 17:46:51 2026  reading ideals above 30000
+Tue Feb 10 17:46:51 2026  commencing singleton removal, initial pass
+Tue Feb 10 17:47:08 2026  memory use: 47.1 MB
+Tue Feb 10 17:47:08 2026  reading all ideals from disk
+Tue Feb 10 17:47:08 2026  memory use: 51.8 MB
+Tue Feb 10 17:47:08 2026  keeping 1832970 ideals with weight <= 200, target excess is 8422
+Tue Feb 10 17:47:08 2026  commencing in-memory singleton removal
+Tue Feb 10 17:47:09 2026  begin with 1643936 relations and 1832970 unique ideals
+Tue Feb 10 17:47:09 2026  reduce to 591567 relations and 517260 ideals in 11 passes
+Tue Feb 10 17:47:09 2026  max relations containing the same ideal: 98
+Tue Feb 10 17:47:09 2026  removing 135692 relations and 103423 ideals in 32269 cliques
+Tue Feb 10 17:47:09 2026  commencing in-memory singleton removal
+Tue Feb 10 17:47:09 2026  begin with 455875 relations and 517260 unique ideals
+Tue Feb 10 17:47:09 2026  reduce to 433022 relations and 389456 ideals in 7 passes
+Tue Feb 10 17:47:09 2026  max relations containing the same ideal: 78
+Tue Feb 10 17:47:09 2026  removing 111396 relations and 79127 ideals in 32269 cliques
+Tue Feb 10 17:47:09 2026  commencing in-memory singleton removal
+Tue Feb 10 17:47:09 2026  begin with 321626 relations and 389456 unique ideals
+Tue Feb 10 17:47:09 2026  reduce to 301247 relations and 288427 ideals in 7 passes
+Tue Feb 10 17:47:09 2026  max relations containing the same ideal: 61
+Tue Feb 10 17:47:10 2026  relations with 0 large ideals: 140
+Tue Feb 10 17:47:10 2026  relations with 1 large ideals: 69
+Tue Feb 10 17:47:10 2026  relations with 2 large ideals: 1066
+Tue Feb 10 17:47:10 2026  relations with 3 large ideals: 8528
+Tue Feb 10 17:47:10 2026  relations with 4 large ideals: 33984
+Tue Feb 10 17:47:10 2026  relations with 5 large ideals: 77932
+Tue Feb 10 17:47:10 2026  relations with 6 large ideals: 90874
+Tue Feb 10 17:47:10 2026  relations with 7+ large ideals: 88654
+Tue Feb 10 17:47:10 2026  commencing 2-way merge
+Tue Feb 10 17:47:10 2026  reduce to 184069 relation sets and 171249 unique ideals
+Tue Feb 10 17:47:10 2026  commencing full merge
+Tue Feb 10 17:47:14 2026  memory use: 22.8 MB
+Tue Feb 10 17:47:14 2026  found 86994 cycles, need 83449
+Tue Feb 10 17:47:15 2026  weight of 83449 cycles is about 6115981 (73.29/cycle)
+Tue Feb 10 17:47:15 2026  distribution of cycle lengths:
+Tue Feb 10 17:47:15 2026  1 relations: 5076
+Tue Feb 10 17:47:15 2026  2 relations: 6511
+Tue Feb 10 17:47:15 2026  3 relations: 7389
+Tue Feb 10 17:47:15 2026  4 relations: 7355
+Tue Feb 10 17:47:15 2026  5 relations: 7315
+Tue Feb 10 17:47:15 2026  6 relations: 7007
+Tue Feb 10 17:47:15 2026  7 relations: 6430
+Tue Feb 10 17:47:15 2026  8 relations: 5940
+Tue Feb 10 17:47:15 2026  9 relations: 5379
+Tue Feb 10 17:47:15 2026  10+ relations: 25047
+Tue Feb 10 17:47:15 2026  heaviest cycle: 22 relations
+Tue Feb 10 17:47:15 2026  commencing cycle optimization
+Tue Feb 10 17:47:15 2026  start with 616306 relations
+Tue Feb 10 17:47:16 2026  pruned 21536 relations
+Tue Feb 10 17:47:16 2026  memory use: 18.1 MB
+Tue Feb 10 17:47:16 2026  distribution of cycle lengths:
+Tue Feb 10 17:47:16 2026  1 relations: 5076
+Tue Feb 10 17:47:16 2026  2 relations: 6668
+Tue Feb 10 17:47:16 2026  3 relations: 7633
+Tue Feb 10 17:47:16 2026  4 relations: 7589
+Tue Feb 10 17:47:16 2026  5 relations: 7688
+Tue Feb 10 17:47:16 2026  6 relations: 7225
+Tue Feb 10 17:47:16 2026  7 relations: 6683
+Tue Feb 10 17:47:16 2026  8 relations: 6217
+Tue Feb 10 17:47:16 2026  9 relations: 5581
+Tue Feb 10 17:47:16 2026  10+ relations: 23089
+Tue Feb 10 17:47:16 2026  heaviest cycle: 22 relations
+Tue Feb 10 17:47:16 2026  RelProcTime: 53
+Tue Feb 10 17:47:16 2026  elapsed time 00:00:54
+Tue Feb 10 17:47:16 2026 LatSieveTime: 158.174
+Tue Feb 10 17:47:16 2026 -> Running matrix solving step ...
+Tue Feb 10 17:47:16 2026  
+Tue Feb 10 17:47:16 2026  
+Tue Feb 10 17:47:16 2026  Msieve v. 1.53 (SVN 1005)
+Tue Feb 10 17:47:16 2026  random seeds: 0c9658d0 e3270eeb
+Tue Feb 10 17:47:16 2026  factoring 21565376795800530644778231222493061486717797418998383471131189682516193666415838029014125893 (92 digits)
+Tue Feb 10 17:47:17 2026  searching for 15-digit factors
+Tue Feb 10 17:47:17 2026  commencing number field sieve (92-digit input)
+Tue Feb 10 17:47:17 2026  R0: -12094120727604067025271
+Tue Feb 10 17:47:17 2026  R1: 53247074255
+Tue Feb 10 17:47:17 2026  A0: 21450606238005323049201518
+Tue Feb 10 17:47:17 2026  A1: 119904348999301866469
+Tue Feb 10 17:47:17 2026  A2: -340629552066634
+Tue Feb 10 17:47:17 2026  A3: -358329836
+Tue Feb 10 17:47:17 2026  A4: 1008
+Tue Feb 10 17:47:17 2026  skew 527927.17, size 1.510e-012, alpha -4.864, combined = 4.049e-008 rroots = 2
+Tue Feb 10 17:47:17 2026  
+Tue Feb 10 17:47:17 2026  commencing linear algebra
+Tue Feb 10 17:47:17 2026  read 83449 cycles
+Tue Feb 10 17:47:18 2026  cycles contain 279874 unique relations
+Tue Feb 10 17:47:21 2026  read 279874 relations
+Tue Feb 10 17:47:21 2026  using 20 quadratic characters above 4294917295
+Tue Feb 10 17:47:23 2026  building initial matrix
+Tue Feb 10 17:47:27 2026  memory use: 34.7 MB
+Tue Feb 10 17:47:27 2026  read 83449 cycles
+Tue Feb 10 17:47:27 2026  matrix is 83270 x 83449 (25.4 MB) with weight 8168204 (97.88/col)
+Tue Feb 10 17:47:27 2026  sparse part has weight 5749096 (68.89/col)
+Tue Feb 10 17:47:27 2026  filtering completed in 2 passes
+Tue Feb 10 17:47:27 2026  matrix is 83210 x 83389 (25.4 MB) with weight 8164487 (97.91/col)
+Tue Feb 10 17:47:27 2026  sparse part has weight 5747156 (68.92/col)
+Tue Feb 10 17:47:28 2026  matrix starts at (0, 0)
+Tue Feb 10 17:47:28 2026  matrix is 83210 x 83389 (25.4 MB) with weight 8164487 (97.91/col)
+Tue Feb 10 17:47:28 2026  sparse part has weight 5747156 (68.92/col)
+Tue Feb 10 17:47:28 2026  saving the first 48 matrix rows for later
+Tue Feb 10 17:47:28 2026  matrix includes 64 packed rows
+Tue Feb 10 17:47:28 2026  matrix is 83162 x 83389 (24.4 MB) with weight 6480054 (77.71/col)
+Tue Feb 10 17:47:28 2026  sparse part has weight 5552243 (66.58/col)
+Tue Feb 10 17:47:28 2026  using block size 8192 and superblock size 786432 for processor cache size 8192 kB
+Tue Feb 10 17:47:29 2026  commencing Lanczos iteration
+Tue Feb 10 17:47:29 2026  memory use: 17.9 MB
+Tue Feb 10 17:47:46 2026  linear algebra at 57.8%, ETA 0h 0m
+Tue Feb 10 17:47:59 2026  lanczos halted after 1316 iterations (dim = 83160)
+Tue Feb 10 17:47:59 2026  recovered 32 nontrivial dependencies
+Tue Feb 10 17:47:59 2026  BLanczosTime: 42
+Tue Feb 10 17:47:59 2026  elapsed time 00:00:43
+Tue Feb 10 17:47:59 2026 -> Running square root step ...
+Tue Feb 10 17:47:59 2026  
+Tue Feb 10 17:47:59 2026  
+Tue Feb 10 17:47:59 2026  Msieve v. 1.53 (SVN 1005)
+Tue Feb 10 17:47:59 2026  random seeds: f48c7690 75d92202
+Tue Feb 10 17:47:59 2026  factoring 21565376795800530644778231222493061486717797418998383471131189682516193666415838029014125893 (92 digits)
+Tue Feb 10 17:48:00 2026  searching for 15-digit factors
+Tue Feb 10 17:48:00 2026  commencing number field sieve (92-digit input)
+Tue Feb 10 17:48:00 2026  R0: -12094120727604067025271
+Tue Feb 10 17:48:00 2026  R1: 53247074255
+Tue Feb 10 17:48:00 2026  A0: 21450606238005323049201518
+Tue Feb 10 17:48:00 2026  A1: 119904348999301866469
+Tue Feb 10 17:48:00 2026  A2: -340629552066634
+Tue Feb 10 17:48:00 2026  A3: -358329836
+Tue Feb 10 17:48:00 2026  A4: 1008
+Tue Feb 10 17:48:00 2026  skew 527927.17, size 1.510e-012, alpha -4.864, combined = 4.049e-008 rroots = 2
+Tue Feb 10 17:48:00 2026  
+Tue Feb 10 17:48:00 2026  commencing square root phase
+Tue Feb 10 17:48:00 2026  reading relations for dependency 1
+Tue Feb 10 17:48:00 2026  read 41540 cycles
+Tue Feb 10 17:48:00 2026  cycles contain 139682 unique relations
+Tue Feb 10 17:48:02 2026  read 139682 relations
+Tue Feb 10 17:48:02 2026  multiplying 139682 relations
+Tue Feb 10 17:48:07 2026  multiply complete, coefficients have about 5.22 million bits
+Tue Feb 10 17:48:07 2026  initial square root is modulo 1026029
+Tue Feb 10 17:48:12 2026  sqrtTime: 12
+Tue Feb 10 17:48:12 2026  p46 factor: 4343374697891065474200031842625303410093845713
+Tue Feb 10 17:48:12 2026  p46 factor: 4965120049686628174701117715736096660754359861
+Tue Feb 10 17:48:12 2026  elapsed time 00:00:13
+Fri Feb 13 19:49:59 2026 -> factmsieve.py (v0.76)
+Fri Feb 13 19:49:59 2026 -> This is client 1 of 1
+Fri Feb 13 19:49:59 2026 -> Running on 4 Cores with 1 hyper-thread per Core
+Fri Feb 13 19:49:59 2026 -> Working with NAME = task6
+Fri Feb 13 19:49:59 2026 -> Selected lattice siever: gnfs-lasieve4I11e
+Fri Feb 13 19:49:59 2026 -> Creating param file to detect parameter changes...
+Fri Feb 13 19:49:59 2026 -> Running lattice siever ...
+Fri Feb 13 19:49:59 2026 -> entering sieving loop
+Fri Feb 13 19:49:59 2026 -> Running square root step ...
+Fri Feb 13 19:49:59 2026  
+Fri Feb 13 19:49:59 2026  
+Fri Feb 13 19:49:59 2026  Msieve v. 1.53 (SVN 1005)
+Fri Feb 13 19:49:59 2026  random seeds: 39755ee0 fefc5e04
+Fri Feb 13 19:49:59 2026  factoring 21565376795800530644778231222493061486717797418998383471131189682516193666415838029014125893 (92 digits)
+Fri Feb 13 19:50:00 2026  searching for 15-digit factors
+Fri Feb 13 19:50:00 2026  commencing number field sieve (92-digit input)
+Fri Feb 13 19:50:00 2026  R0: -12094120727604067025271
+Fri Feb 13 19:50:00 2026  R1: 53247074255
+Fri Feb 13 19:50:00 2026  A0: 21450606238005323049201518
+Fri Feb 13 19:50:00 2026  A1: 119904348999301866469
+Fri Feb 13 19:50:00 2026  A2: -340629552066634
+Fri Feb 13 19:50:00 2026  A3: -358329836
+Fri Feb 13 19:50:00 2026  A4: 1008
+Fri Feb 13 19:50:00 2026  skew 527927.17, size 1.510e-012, alpha -4.864, combined = 4.049e-008 rroots = 2
+Fri Feb 13 19:50:00 2026  
+Fri Feb 13 19:50:00 2026  commencing square root phase
+Fri Feb 13 19:50:00 2026  reading relations for dependency 1
+Fri Feb 13 19:50:00 2026  read 41540 cycles
+Fri Feb 13 19:50:00 2026  cycles contain 139682 unique relations
+Fri Feb 13 19:50:02 2026  read 139682 relations
+Fri Feb 13 19:50:02 2026  multiplying 139682 relations
+Fri Feb 13 19:50:05 2026  multiply complete, coefficients have about 5.22 million bits
+Fri Feb 13 19:50:05 2026  initial square root is modulo 1026029
+Fri Feb 13 19:50:09 2026  sqrtTime: 9
+Fri Feb 13 19:50:09 2026  p46 factor: 4343374697891065474200031842625303410093845713
+Fri Feb 13 19:50:09 2026  p46 factor: 4965120049686628174701117715736096660754359861
+Fri Feb 13 19:50:09 2026  elapsed time 00:00:10
+Fri Feb 13 20:07:51 2026 -> factmsieve.py (v0.76)
+Fri Feb 13 20:07:51 2026 -> This is client 1 of 1
+Fri Feb 13 20:07:51 2026 -> Running on 4 Cores with 1 hyper-thread per Core
+Fri Feb 13 20:07:51 2026 -> Working with NAME = task6
+Fri Feb 13 20:07:51 2026 -> Selected lattice siever: gnfs-lasieve4I11e
+Fri Feb 13 20:07:51 2026 -> No parameter change detected, resuming... 
+Fri Feb 13 20:07:51 2026 -> Running lattice siever ...
+Fri Feb 13 20:07:51 2026 -> entering sieving loop
+Fri Feb 13 20:07:51 2026 -> Running square root step ...
+Fri Feb 13 20:07:51 2026  
+Fri Feb 13 20:07:51 2026  
+Fri Feb 13 20:07:51 2026  Msieve v. 1.53 (SVN 1005)
+Fri Feb 13 20:07:51 2026  random seeds: 816ab5bc 8c042af5
+Fri Feb 13 20:07:51 2026  factoring 21565376795800530644778231222493061486717797418998383471131189682516193666415838029014125893 (92 digits)
+Fri Feb 13 20:07:52 2026  searching for 15-digit factors
+Fri Feb 13 20:07:52 2026  commencing number field sieve (92-digit input)
+Fri Feb 13 20:07:52 2026  R0: -12094120727604067025271
+Fri Feb 13 20:07:52 2026  R1: 53247074255
+Fri Feb 13 20:07:52 2026  A0: 21450606238005323049201518
+Fri Feb 13 20:07:52 2026  A1: 119904348999301866469
+Fri Feb 13 20:07:52 2026  A2: -340629552066634
+Fri Feb 13 20:07:52 2026  A3: -358329836
+Fri Feb 13 20:07:52 2026  A4: 1008
+Fri Feb 13 20:07:52 2026  skew 527927.17, size 1.510e-012, alpha -4.864, combined = 4.049e-008 rroots = 2
+Fri Feb 13 20:07:52 2026  
+Fri Feb 13 20:07:52 2026  commencing square root phase
+Fri Feb 13 20:07:52 2026  reading relations for dependency 1
+Fri Feb 13 20:07:52 2026  read 41540 cycles
+Fri Feb 13 20:07:52 2026  cycles contain 139682 unique relations
+Fri Feb 13 20:07:54 2026  read 139682 relations
+Fri Feb 13 20:07:54 2026  multiplying 139682 relations
+Fri Feb 13 20:07:58 2026  multiply complete, coefficients have about 5.22 million bits
+Fri Feb 13 20:07:58 2026  initial square root is modulo 1026029
+Fri Feb 13 20:08:02 2026  sqrtTime: 10
+Fri Feb 13 20:08:02 2026  p46 factor: 4343374697891065474200031842625303410093845713
+Fri Feb 13 20:08:02 2026  p46 factor: 4965120049686628174701117715736096660754359861
+Fri Feb 13 20:08:02 2026  elapsed time 00:00:11

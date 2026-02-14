@@ -1,0 +1,37 @@
+// Matt Dobaj - CISC 468 - Assignment 2
+#include <stdio.h>
+#include <stdlib.h>
+#include <openssl/bn.h>
+#include <openssl/crypto.h>
+#include <openssl/rand.h>
+
+int main() {
+	// Parse inputs
+	const char n_string[] = "07421D290018988060A0F421C4BCF19CA09FB066DD";
+    const char d_string[] = "0124898EC0F31E5F67D72E4017BDDE4723A3DCB7C1";
+    const char message[] = "12e6c403952e461afd626e2c81d7b53d0cfe043f3";
+
+	BIGNUM *n = NULL;
+	BN_hex2bn(&n, n_string);
+
+    BIGNUM *d = NULL;
+	BN_hex2bn(&d, d_string);
+
+    BIGNUM *msg = NULL;
+	BN_hex2bn(&msg, message);
+
+    // Calculate decrypted message
+    BN_CTX *ctx = BN_CTX_new();
+	BIGNUM *out = BN_new();
+	BN_mod_exp(out, msg, d, n, ctx);
+
+    char *s1 = BN_bn2hex(out);
+	printf("decrypted message: 0x%s\n", s1);
+
+	BN_free(n);
+	BN_free(msg);
+    BN_free(d);
+    BN_free(out);
+    BN_CTX_free(ctx);
+    OPENSSL_free(s1);
+}
